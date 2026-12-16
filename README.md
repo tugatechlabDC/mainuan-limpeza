@@ -92,16 +92,6 @@ No Kubuntu também pode abrir o ficheiro com o Discover.
 - Recomendadas: `flatpak`, `libglib2.0-bin`, `libnotify-bin`, `iso-codes`
 - Sugeridas: `timeshift` ou `snapper`, `dkms`
 
-## Construir o pacote
-
-```bash
-git clone https://github.com/<utilizador>/mainuan-limpeza.git
-cd mainuan-limpeza
-./build-deb.sh
-```
-
-O pacote fica em `dist/`.
-
 ## Utilização
 
 ```text
